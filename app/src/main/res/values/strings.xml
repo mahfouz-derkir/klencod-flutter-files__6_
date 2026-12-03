@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi Audit</string>
+    <string name="hint_ssid">اسم الشبكة (SSID)</string>
+    <string name="hint_bssid">عنوان MAC (اختياري)</string>
+    <string name="action_analyze">تحليل</string>
+    <string name="action_clear">تفريغ</string>
+    <string name="status_idle">أدخل اسم الشبكة ثم اضغط تحليل.</string>
+    <string name="status_working">جارٍ توليد المرشّحين…</string>
+    <string name="status_done">تم توليد %1$d مرشّح.</string>
+    <string name="err_ssid_required">اسم الشبكة مطلوب</string>
+    <string name="score_format">%1$d%%</string>
+    <string name="copied">تم نسخ المفتاح</string>
+</resources>
